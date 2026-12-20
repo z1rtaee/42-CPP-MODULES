@@ -3,6 +3,7 @@
 
 # include <iostream>
 # include <string>
+# include <cstdlib>
 # include <map>
 
 typedef std::map<std::string, double> database;
